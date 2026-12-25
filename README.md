@@ -4,8 +4,6 @@ A GenAI event planner for weddings, birthdays, and community events. You write a
 
 Trestle is not a vendor marketplace and it does not invent prices. It does the arithmetic and the scheduling itself, then uses Gemini to write the wording around those facts.
 
-**Demo video:** add the unlisted YouTube or Drive link here before submitting.
-
 ## The vertical
 
 General "event planning" tools tend to split into two camps: venue marketplaces that want a booking, and checklists that are the same twelve items for every event. Both leave the host doing the actual thinking.
